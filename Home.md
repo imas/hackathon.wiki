@@ -1,1 +1,2 @@
-Welcome to the hackathon wiki!
+### 企画会議関連
+* [[アイマスハッカソン第2回企画会議アジェンダ]]
